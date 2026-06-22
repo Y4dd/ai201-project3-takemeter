@@ -28,7 +28,7 @@ barely beat the zero-shot baseline; rhetorical mode is harder and more meaningfu
 
 | Label | Definition |
 |---|---|
-| `venting` | Primarily expresses emotion or seeks solidarity, with no genuine concrete question and no informational content. |
+| `venting` | Primarily expresses emotion or seeks solidarity, with no genuine concrete question and no informational content. Also used as the residual bucket for posts that are emotionally flat but fail both other rules (no real story/data/event, no defended thesis, no primary-point ask) — e.g. a bare market-trivia question with no personal stakes. |
 | `advice_seeking` | Poses a genuine, concrete, actionable question or decision and wants input from the reader. |
 | `commentary` | Either asserts and defends an opinion about the field/market/AI, **or** recounts a specific personal experience, story, data, or news event — without a concrete ask. |
 
@@ -124,6 +124,38 @@ matches wins:
   (9%) were both far under the 20% balance target even after tightening rule 1 — re-scraping
   was out of scope, so the two were merged into `commentary` per the data collection plan's
   merge fallback (see §4), moving from a 4-label to a 3-label taxonomy.
+
+### Council pass on `needs_review` (49/200 flagged, post-M3)
+
+A second review pass found 49 posts flagged `needs_review`, clustering into three patterns.
+Run through a structured council to decide which to fix vs. accept as documented limitation:
+
+- **Bare-curiosity questions defaulting to `venting`** (~11 posts: no story, no thesis, no
+  personal stakes, and often no real emotional content either) — **accepted as-is**. This is
+  a residual-bucket usage of `venting`, now made explicit in the label definition above,
+  rather than a per-post relabel.
+- **Hedged thesis disguised as a question** (`commentary` boundary, id 35 was the test case)
+  — **left as currently labeled** (not individually relabeled); same residual-bucket
+  reasoning applies and re-opening this boundary post-by-post was judged lower leverage than
+  the `advice_seeking` fix below.
+- **`advice_seeking` applied under two different standards** — some posts got
+  `advice_seeking` for having *any* genuine non-rhetorical question (ids 18, 20); others
+  (ids 29, 105, 164, 168) were held to the written rule that the ask must be the post's
+  *primary point*. Resolved in favor of the stricter, already-precedented standard:
+  - id 18 (internship return-offer story, closing question asks about *others'* outcomes,
+    not a pending decision) → reclassified `advice_seeking` → `commentary` (rule 2,
+    recounted specific personal experience).
+  - id 20 (Palantir reputation/stigma, no story, no pending decision, solidarity-seeking) →
+    reclassified `advice_seeking` → `venting`.
+- **Meta-thread template posts**: ids 128 (Friday Rant Thread), 155 (Resume Sharing Thread),
+  189 (Interview Discussion Thread) were confirmed to be recurring stickied threads with no
+  individually-authored content, not real posts. **Dropped from the dataset** (200 → 197);
+  re-scraping for backfill was judged not worth it for 3 posts, and balance still holds
+  (`advice_seeking` 61.9%, `venting` 20.8%, `commentary` 17.3%).
+- id 65 (self-harm hyperbole, "404 myself by my 30th bday") and id 146 (discloses
+  bipolar/SSDI history) — sensitivity flags unrelated to the label itself. Both kept as-is;
+  the rhetorical-mode classification isn't in question and the language reflects this
+  subreddit's actual register.
 
 ---
 

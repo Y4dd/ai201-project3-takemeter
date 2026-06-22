@@ -10,7 +10,7 @@
     "id": 2,
     "text": "To the people who post \"I haven't written a single line of code in 6 months\", what's Plan B?. I keep reading people posting here about \"we're cooked\", \"riding out this wave\", and \"time to upskill\". To the people here who are around 27-30, what actually IS your backup plan? I'm struggling to understand how so many here are seemingly cheering on their own obsolescence",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Rhetorical/accusatory question to others, not a genuine ask for own decision; incredulity rather than an argued thesis. Boundary vs commentary, confirmed with user."
   },
   {
@@ -45,14 +45,14 @@
     "id": 7,
     "text": "What's even the point anymore?. Yesterday I had my final exam in compiler design. AI and internet allowed. We were given over 5 hours to design a language from specifications and to make a basic compiler which compiled to CMa instructions. I used AI because this is an exam, not a practice session, and I'm not stupid. I pasted the instructions and the sample code given and claude generated a program which passed 75% of the given unit tests off the bat (lowest settings so low effort and no thinking). I kept pasting in the errors until it passed all the unit tests then submitted. This took no more than 20 minutes. I felt so weird having \"completed\" the exam in such a short amount of time that I sat around for another 40 minutes or so until other people started to get up and leave.\n\n  \nWhat options would I even have with a computer science degree? There are so many programs on the internet for AI to chew up and spit out that I don't feel like I can create anything of worth. I like making algorithms which is why I even took the compiler design class in the first place. I genuinely like computer science but it is so extremely demotivating when my 4 hours of work can be generated in a couple of minutes",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Recounts a specific exam/cheating incident; closing 'what options would I even have' reads as rhetorical despair, not a genuine actionable ask."
   },
   {
     "id": 8,
     "text": "Is AI slop from new hires a problem at your company or just mine?. I work at one of the big well known tech companies (not faang but in the same realm) as a Lead Engineer.  I specifically work in our hyperscaler division. I’ve been with the company around 9 years now and have seen the ups and downs, but for the most part our hires have been decent and competent and care about the work we do. \n\nIn the past 18 months, our hires have become absolute dogshit. Making multi-six figure salaries while all their code is written by Codex, they openly admit this too and are almost proud of it. Constantly praising AI and how great it is. They all have huge ego’s and produce some of the worst code I’ve ever seen. \n\nWe gave one of these guys, we’ll call him Jim, a simple problem in a basic shell script and guided him to the exact line of code the problem was in. An hour later he comes back with “I think I fixed it, give it a try” two of our tenured engineers review, come back and ping me and go “what the heck did this guy do”. The code is DOUBLE the lines it was when we gave it to him. \n\nI shoot him an IM “Hey Jim, what did you do to this script?”, “Oh I refactored it because it didn’t make a whole lot of sense and this makes it more readable and more resilient”, “Okay…it still doesn’t work. Check x on x commit, that resolution should work”, “hmmm. Okay I’ll take a look”.\n\nAnother 30 minutes goes by and he IM’s back saying he’s fixed it, now the script is TRIPLE the size and still doesn’t work. This goes back and forth for like 3 hours until finally another one of my engineers goes and fixes the issue by going back to the old script and changing a single line of code. \n\nI go back to Jim and ask what he did to try and understand the disconnect since we basically gave him the resolution and he said “Oh well I just ran it through Codex each time!”. Safe to say I almost had a stroke as it was a simple “grep” that fixed the issue.  \n\nThis has become a problem with every single senior level engineer we’ve hired in the past 18 months. They all use the most tokens out of all our staff too. A good 75% of those tokens are wasted on them developing internal tools that nobody ever ends up using because they’re terrible, yet they present them to upper management and act like they’ve re-invented the wheel. They’re so damn proud of the slop they’ve churned out. The chip on their shoulders is maddening, one of them told me a few days ago he’s gonna try and get Staff Engineer this year during reviews and he’s been here less than 9 months. I’m seriously considering quitting tech all together because of this.\n\nIs this an issue with my company? Or the industry as a whole?",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Recounted workplace anecdote (specific hires/incidents) with a broad rhetorical closing question, not a stated thesis. Boundary vs commentary, confirmed with user."
   },
   {
@@ -80,7 +80,7 @@
     "id": 12,
     "text": "Judge blocks 100,000 h1b fee. We have the 100,000 fee on h1bs blocked by a judge, will this mean more competition for the tech industry for new grads, or has the job market for entry level tech improved ?",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "News share (H1B fee ruling) plus an open market-interpretation question with no personal decision and no argued position of the poster's own."
   },
   {
@@ -108,7 +108,7 @@
     "id": 16,
     "text": "I haven't written a single line of code in 2 months. Are we all cooked?. I switched jobs two months ago as a native mobile dev.\n\nIn my last fintech job, I wrote most of the code myself and had to extend 12 to 13 hours almost twice a week just to debug issues manually.\n\nSince joining here, I have not written a single line of code myself. From unit tests to full features, AI is doing literally all the work. I just do the analysis, write a good prompt, review the code, and document it.\n\nI started shipping features in my first week. I barely had any KT and, to be honest, I still do not understand our project architecture. If we get overloaded, we just switch over to other tech stacks instantly with AI.\n\nI feel like frontend and mobile devs are completely cooked. At some point soon, companies will just hire a single developer to manage both Android and iOS.\n\nRight now, it feels like I am getting free money just to be a prompt engineer. Is anyone else experiencing this? How long can this actually sustain?",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Recounts the poster's own two-month work drought; closing 'are we all cooked / how long can this sustain' reads as rhetorical, not a personal decision or stated thesis."
   },
   {
@@ -121,9 +121,9 @@
   {
     "id": 18,
     "text": "Halfway through my internship and just found out there's no budget to hire me. Halfway through my internship at a very large company and had a meeting with my manager today.\n\nThe feedback was honestly as positive as it could be. They said they have no notes for me, I'm doing great work, and to keep doing what I'm doing. Right now I'm working across 5 different projects and have gotten consistently positive feedback.\n\nThen came the part I was worried about.\n\nThey told me they don't have the headcount or budget to hire another person, so a return offer is extremely unlikely regardless of performance. Guaranteed this fy and in the future its possible but was told to not hold out because they are a lean team.\n\nI graduated with my Master's in May, so going back to school isn't really an option. I guess I'm about to join the sea of people sending thousands upon thousands of applications and praying for a response.\n\nNot sure how I am going to stay motivated through the rest of the internship if I am not gonna get hired, feels like none of it matters if there simply isn't a position available even though the need for additional members on the team is very apparent.\n\nAnyone else been in this situation? How did things work out for you after the internship ended?\n\nGGs",
-    "label": "advice_seeking",
-    "needs_review": true,
-    "notes": "Genuine non-rhetorical question wanting real outcomes from others, relevant to the poster's own anxiety/decision about the remaining internship."
+    "label": "commentary",
+    "needs_review": false,
+    "notes": "Recounts a specific incident (manager meeting, no budget for return offer); closing question asks about others' past outcomes, not a decision pending for the poster -- not the post's primary point, so rule 1 doesn't apply. Rule 2 (recounted specific personal experience) wins. Reclassified from advice_seeking during the council pass to match the stricter primary-point standard used for ids 29/105/164/168."
   },
   {
     "id": 19,
@@ -135,9 +135,9 @@
   {
     "id": 20,
     "text": "Palantir reputation. Do any Palantir employees feel a little out of place when someone asks them where they work? I have a friend who has noticed that it’s a lot harder for him to make friends when he tells someone what he does and I’m wondering if that’s something anyone else has dealt with. Do people tend to give you shit for it?",
-    "label": "advice_seeking",
-    "needs_review": true,
-    "notes": "Genuine non-rhetorical question wanting real answers from readers; confirmed with user over venting given the rule only requires a genuine ask, not a formal decision."
+    "label": "venting",
+    "needs_review": false,
+    "notes": "No story, no pending decision -- a genuine but non-actionable solidarity-seeking question about social stigma, closest in kind to id 89. Reclassified from advice_seeking during the council pass: a genuine non-rhetorical question alone doesn't satisfy rule 1, which requires the ask to be the post's primary decision/point, not just genuine."
   },
   {
     "id": 21,
@@ -199,7 +199,7 @@
     "id": 29,
     "text": "Offer Revoked: THC in NYC. I was recently offered a position through a consultancy at a company in NYC. I accepted and proceeded with the onboarding and background check.\n\nI noticed the Background Check included a panel - and thought nothing of it knowing that in NYC it's not permitted to test.   \nHowever I was shocked when the consultancy informed me that the end-client company had rescinded the offer due to marijuana being found on the test.\n\nHas anyone else had this happen to them? How did you handle it?",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Re-classified under tightened rule 1: the dominant content is the specific revoked-offer incident; 'how did you handle it' is a brief tag-on, not the post's primary point."
   },
   {
@@ -213,7 +213,7 @@
     "id": 31,
     "text": "Honestly, F*** LINKEDIN! Why do we still put up with it!?. FAKE COMPANIES AFTER FAKE COMPANIES! Just trying to harvest as much of your data as possible. My whole job feed is field with these companies:\n\nspeechify\n\n[tether.io](http://tether.io)\n\nHired\n\nmicro1\n\nHired Feed\n\nToptal\n\nCrossover\n\nPulseMediaNL \n\ndevjobs \n\nmercor\n\nbraintrust \n\nbruntwork \n\nvirtusa \n\nTALENTMATE \n\nParamInfo \n\nKeystone \n\nJoveo \n\nQuik \n\ntwine \n\nproxify \n\nTaskify \n\nReferral \n\nCrossing Work\n\nAnd they keep on changing their GODDAMN NAMES every Tuesday intentionally to trick people into applying! Searching for a job has become more than a chore! Like it wasnt already tough in this market and now we need to be careful as to what jobs to click and what jobs are just bait to fetch more of my soul? I have reported these companies to LinkedIn REPEATEDLY! NOTHING! But GOD FORBID I use some automation to streamline my job application process! BAN! IMMEDIATELY! I want to go back to Indeed and other job platforms days where you didnt get spammed by these garbage companies. We need some form of regulation against this to stop companies from data harvesting our CVs. This is insane! Is anyone else is facing this? or am I just unlucky for this? If anyone knows how to clean up my feed, let me know",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Re-classified under tightened rule 1: the post is overwhelmingly a rant about fake LinkedIn postings/recruiters; the closing 'let me know' is a generic tag-on, not the primary point."
   },
   {
@@ -241,7 +241,7 @@
     "id": 35,
     "text": "Is anyone else seeing fewer junior engineers around?. Maybe it's just me, but when I look at engineering teams now, it feels like there are fewer true juniors than there were a few years ago.\n\nLots of senior and staff-level openings.\n\nLots of companies wanting people who can contribute immediately.\n\nNot many teams seem interested in training people from scratch.\n\nFor people already in industry:\n\nIs this actually happening, or am I just looking at a biased sample?",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "No personal decision, no story, no defended thesis -- a bare trend-confirmation question with no actionable stakes for the poster; falls to the rule-4 default bucket."
   },
   {
@@ -262,14 +262,14 @@
     "id": 38,
     "text": "Laid off for almost a year, is there any hope?. I was a senior software engineer and got laid off last july. I haven't had any offers in all that time. I keep wishing software companies would come to their senses on AI but that's not happening.\n\nI'm trying to figure out something to pivot to that won't be replaced by AI. It all seems so hopeless - either the pay is shit, or I need a degree. And I dropped out of college, so don't have _any_ degree to use as a stepping stone",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Title question ('is there any hope') is rhetorical despair, not a concrete ask for pivot suggestions -- emotion dominates."
   },
   {
     "id": 39,
     "text": "What's one career mistake in tech that you thought was a good idea at the time?. I'm curious what lessons people learned the hard way.\n\nCould be anything:\n\nJob hopping too much (or not enough)\n\nChasing a higher salary\n\nStaying at a company too long\n\nGrinding LeetCode for months\n\nTaking a startup job\n\nTaking a FAANG job\n\nGetting a CS degree\n\nNot networking\n\nLooking back, what's something you genuinely thought was the right move but later realized wasn't?",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Bare crowd-sourcing poll ('what's a career mistake you made') with no personal decision pending for the poster -- rule-4 default."
   },
   {
@@ -325,28 +325,28 @@
     "id": 47,
     "text": "Huge uptick in recruiters reaching out this week. Not trying to credit farm or looking to get smoke blown up my ass, but I noticed the largest uptick in recruiters reaching out to me the last week than ever before. \n\nI have 7 yoe and work in the nyc area. I have linkedin but don’t even open the app. I haven’t even responded to a recruiter in months. I see the notifications from my email. \n\nThe past week I’ve gotten more than ever. Is it related to companies finding out how expensive AI is? My company did a round in March prior to GitHub announcing the skyrocketing price. They have since taken away opus and gpt 5.5 due to costs. \n\nI’m sure all the bots deployed by the AI companies and doomers on the sub will downvote me real quick just wondering if anyone else noticed similar behavior",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Proposes a tentative thesis (companies cutting recruiter headcount due to AI cost) rather than a bare question -- argued (if hedged) position about the industry."
   },
   {
     "id": 48,
     "text": "A Mid-Level Developer's experience talking with the CTO of an AI-First Company. I'll be the first to admit that I'm not at the top of the food chain in our field.\n\nI'm a web developer who learned programming during the pandemic after my original industry was hit hard, leaving me unemployed. I earned a bachelor's degree and attended bootcamps because I felt I wasn't learning enough about software development. I landed an internship that eventually turned into a junior position, and I'm now a mid-level developer aiming to reach senior level soon.\n\nIn the almost six years of my career, I've worked with legacy databases, back-end and front-end development, cloud technologies, and much more. I learned the job the hard way by participating in a large migration project that took years to complete. Along the way, I came to understand how important it is to stay close to both the product and its users. I've become someone whose input is valued by product owners and have gained enough experience to mentor interns, some of whom have since become junior developers themselves.\n\nToday, I interviewed for a late mid-level position at a company that proudly describes itself as AI-first. It's a medium-sized company compared to my current employer, with around 350 employees, operating in the creative and entertainment space. Many of its employees work with social media, and its primary revenue comes from advertising and partnerships with well-known brands. I'm actually a consumer of its main products and genuinely think it's an amazing company.\n\nDuring today's interview, I spoke with the company's CTO. This was my fifth conversation with them: the previous interviews were with an HR representative (who reached out to me on LinkedIn), a tech lead (with whom I spoke for nearly two hours and who shared many of my reservations about AI—that was easily the best part of the process so far), a manager, and the Head of Technology. If that feels excessive for a mid-level position, I agree.\n\nThe CTO explained, very transparently, that the company sees AI as *the* defining tool of the future, and that their biggest concern is being outpaced by a smaller company making better use of it. To quote her: \"using AI to do the work of 20 people with a single person assisted by agents.\"\n\nShe went on to explain that the company expects every employee to solve problems and create solutions—not just by prompting models or asking them for analysis, but by building workflows and automations, simplifying processes, and using AI in creative work as well. She described this as a continuous feedback loop managed by designers and other creatives, and said she considers those people \"builders.\"\n\nHer expectations for my position are that I, together with a team of five other developers—three of whom have less than three years of experience and were previously building user interfaces in n8n because, as they put it, \"that's how things are done here\" before the aforementioned tech lead joined last December—would support every department in the company in building their own solutions. In particular, we'd step in whenever they hit a wall with their software or felt that security might become an issue. Part of our team is apparently dedicated to evaluating those risks in some capacity, although no one has been able to clearly explain to me how that process works. It almost feels like they have a specialized field team for it, which is pretty wild.\n\nHer extremely pragmatic view of AI, especially when we discussed how the creative teams approached it, left me deeply uncomfortable. When she asked why I wasn't having AI write all of my code, I stood my ground and explained that the technology simply isn't there yet. I told her that AI models have a tendency to hallucinate business rules, can introduce security issues, and generally perform best when they're applied to smaller, well-defined tasks such as individual components, code analysis, or other work with a limited scope. She didn't seem to disagree, but given her pragmatic approach, it was hard to tell whether she genuinely acknowledged those limitations or simply interpreted my answer as an inability to get the most out of AI.\n\nAnyway, I'm genuinely concerned for anyone applying to an AI-first company—and that mindset seems to be spreading fast. None of it really makes much sense to me. If AI is writing, drawing, and learning how to engage with people on social media for us, then what exactly is the point of working? I have no desire to teach AI to do my job, let alone train it to interact with me while pretending to be funny.\n\nI don't really use social media, but I checked out the company's Instagram and honestly found half of the content to be unimaginative and unfunny. Apparently, though, they've crunched the numbers and it works.\n\nFor the first time in my career, no, actually in my life, I feel like I may have to lie to move forward. I'll probably have to tell people I'm passionate about AI and build pointless automations just to showcase them in my portfolio, so CTOs can see that I work with their preferred no-code and low-code tools. I find that deeply disheartening.\n\nI wish everyone here the best of luck when applying for positions at companies like these. Be prepared to tell them that you're excited about the idea of interacting with AI for virtually everything you do.\n\nAnd no, this was not written by AI, but since english is not my first language and I don't usually write long text like this, I actually used it for semantics alone. Thank you for reading and share your thoughts if you'd like!",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Dominant content recounts a specific interview/CTO conversation in detail; closing generalized concern is an emotional extrapolation, not an argued, defended thesis."
   },
   {
     "id": 49,
     "text": "What's the most you have ever larped?. What's the most you have ever larped on your resume?",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Lighthearted bare poll with no personal decision, no story, no defended thesis -- rule-4 default."
   },
   {
     "id": 50,
     "text": "Why the sudden popularity of \"Forward-Deployed Engineer\" again? Who was the culprit?. I know Palantir coined the term from 2011, but recent tech circles and businesses have started using this and opening positions for this. Does anybody know which organization or particular event ignited the spark?in",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Purely factual/informational ask ('which event ignited the spark') with no personal stakes -- imperfect fit for rule-4's 'emotion/solidarity' framing but falls there by elimination."
   },
   {
@@ -367,14 +367,14 @@
     "id": 53,
     "text": "Going into the trades doesn't seem like a viable pivot for those out of work. I applied to the Stationary Engineers union and honestly I was somewhat right in the sense that getting a trade job is almost as hard as getting a FAANG job lol. The amount of work you would have to do to get into any unionized trade makes it to the point where if you're a new grad it honestly seems to make more sense to try to thug it out and apply to every single open job in the country and hope for the best rather than spend another 4-5-6-7-8 years before you get to make any real money OR you finally land an SWE role and make $100k+ right out of the gate \n\nlike it doesn't really make sense and getting the experience of trying to test into a skilled labor union made me have a somewhat more positive outlook on this field. It is literally less work to just run through the Odin Project and vibecode some slop projects and spam apply until you get lucky\n\nand to be honest I took four semesters of calculus and have coke bottle glasses and have never had a girlfriend my ass is 100% getting kicked out a job site first day",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Title states a thesis ('trades aren't a viable pivot for the unemployed'), defended using the poster's own union-application experience as evidence."
   },
   {
     "id": 54,
     "text": "With rising cost of AI will its adoption keep increasing?. AI is getting more and more expensive. Huge enterprises burning tokens like crazy. My ex-collegues from F500 companies have roughly $8-10k monthly limits. It costs well above entry-level position and roughly as a mid-engineer.\n\nAt my company (us broker) I’ve got $15k monthly limit which is quite huge.\n\n  \nProviding that \\~80% of a senior sde job is not coding (stakeholder alignment, standardising and clarifying requirements, getting approvals from 2nd party teams like legal, kyc, sec, etc…) do you think entriprises will keep paying those huge paycheques to Anthropic?",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Builds an argument (80% of senior work isn't coding, token costs are huge) toward a position on whether AI spend is sustainable, posed as a question but functionally argued."
   },
   {
@@ -416,7 +416,7 @@
     "id": 60,
     "text": "Company went from paying $39 a month to $250 in june for AI, will it increase again?. My company was paying $39 a month for AI through GitHub CoPilot before June and now it is up to $250. Will it increase again? \n\nWill model token burn increase? For example the multiplier that is associated with each model. I think opus is something like 27x, will that increase too?",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Bare speculative question about future AI pricing trends, no personal decision, no defended thesis -- rule-4 default."
   },
   {
@@ -451,7 +451,7 @@
     "id": 65,
     "text": "This field has destroyed my mental, and im about to give up. I am a 2023 may grad.  I have one year of experience after I graduated during an unorthodox internship but was stupid and left because they weren't paying well.  Maybe I should have stayed but big bills were happening and couldn't swing it (14 an hour btw)\n\nIve been grinding so much harder over the last 8 months in Java basics, Springboot, Spring Security, Unit Testing, and learning docker.  It seems like it is never enough.\n\nI must have went to a shitty school since I passed all my classes, had some close calls though, but I guess I can say I never used AI since it barely was a thing.\n\nMaybe im not as smart as I thought.  I definitely don't have an ego by any means, actually quite the opposite.\n\nI get interviews, with a few second rounders, but no offers.\n\nProbably going to 404 myself by my 30th bday on July 11th, as I hate existing at this point. Im sure this is going to get down voted but idc anymore.\n\nI used to enjoy programming, but my drive is gone and I can barely get out of bed for my shitty job",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Pure emotional despair, no ask, no thesis. Flagging for review: contains concerning self-harm language ('404 myself') -- human should assess whether to exclude this post from the dataset on sensitivity grounds, independent of the rhetorical-mode label."
   },
   {
@@ -479,7 +479,7 @@
     "id": 69,
     "text": "Tired of wasting my time. Hi people, It has been a while since I lost my job as a PHP dev. Until now I only got interviews that were borderline crazy, calls from HR wasting my time just to get my CV and then disappear or rejections without even looking at my CV or talking with me, everything based on age and my salary expectations.\n\nI sincerely don't know what to do, I started because I loved to create new things, I spent countless week-ends improving myself, for nothing at this point.\n\nUntil now I did send hundreds of CV also to junior roles, even if I work in this field since 2013, and nothing.\n\nThere's always something wrong, I got the following said to me:\n\n\\- You're too old, we prefer under 30 due to tax benefits ***(I am 36)***  \n\\- Yeah, ok you did the code challenge, but not as we do it ***(Because I am supposed to know how they do it)***  \n\\- The company decided to hire a candidate that was recommended by an internal person ***(This at the last stage, after wasting 3 times my time with them)***\n\nThe world has gone insane, before it would take maximum 1 week to find a new role. Now, first of all if you do PHP you are stupid it seems. If you try reskilling, as I was doing with Python, then \"You do not have field experience\", are we for real?\n\nI also applied directly to companies, but it's like throwing your CV in a black hole nowadays",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Recounts specific rejection incidents (quoted reasons) rather than a free-floating emotional rant -- anchored in concrete recounted events, no coherent defended thesis."
   },
   {
@@ -556,7 +556,7 @@
     "id": 80,
     "text": "How should I feel right now about Claude code?. I just got a side project nearly finished (gonna make tweaks) with Claude code and it has me feeling weird. On one hand I’m happy I got it done but on the other it felt like the entire craftsmanship of the project got taken out. So like, how do I feel? Should I just make another one that I did or should I be happy that the world is changing like this? It used to take so much longer but my god this thing went crazy. It’s also my first time using the pro stuff, I’ve been hesitant to adopt it",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Re-classified under tightened rule 1: primary point is processing feeling devalued by AI-assisted coding, not actually seeking actionable next steps -- the 'should I' is a soft rhetorical aside."
   },
   {
@@ -584,7 +584,7 @@
     "id": 84,
     "text": "How were selections like in the 90s?. How were the interviews?",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Bare historical curiosity question, no personal stakes, no story, no thesis -- rule-4 default; imperfect fit for the 'emotion/solidarity' framing."
   },
   {
@@ -598,7 +598,7 @@
     "id": 86,
     "text": "Do people still fight over their favorite languages ?. Back in uni everyone was arguing on what was the best programming language",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Bare curiosity poll, no personal stakes, no story, no thesis -- rule-4 default."
   },
   {
@@ -619,7 +619,7 @@
     "id": 89,
     "text": "Coding/Debugging atrophy?. Work at faang. I feel like i've lost the ability to scan through a codebase\n\nYes it's \"slow\",  inefficient, but there was something about it that gave me conviction in the mental-models I built of systems.\n\nNow I use AI and slop out crap. I'm not confident in anything it says and generally have less conviction in my own PRs.\n\nLost a lot of confidence in my abilities.\n\nAnyone in the same boat?",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Solidarity-seeking ('anyone in the same boat') framed around lost confidence, no actionable ask, no thesis."
   },
   {
@@ -633,7 +633,7 @@
     "id": 91,
     "text": "Do you guys think there will be a resurgence of QA?. given how AI driven companies are now, squeezing developers thin with velocity, and quality is constantly in question (and that developers don’t know what the shit they push), \n\n  \ndo you guys think QA, testers who are good at testing black box products and checking for regression, will see a resurgence in the market??\n\n  \nI think that’s definitely possible given that quality HAS to be an issue that need a better guardrail now that (AI driven) developers can’t provide that anymore",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Argues a case (AI-driven velocity erodes quality, QA will be needed) before posing it as a question -- functionally a defended position."
   },
   {
@@ -647,14 +647,14 @@
     "id": 93,
     "text": "I can't ship code that I don't understand and I'm not sure AI is making me faster for some tasks. I'm just writing this to get it off my chest or maybe some form of a \"Is it only me?!\", anyway, there’s no denying that AI is highly useful; I’m definitely not dismissing it as just a bubble. It really boosts your output on greenfield projects, during prototyping, or when you just need to get something out the door for quick feedback without worrying about long-term maintenance.\n\n**However**, on brownfield projects involving complex business logic, the kind that touches multiple files and flows (like adding a new login method to migrate legacy user data), I'm starting to think it's better not to let AI write the whole thing. It's not that the AI does a poor job; it actually does quite well. But the generated code almost always needs some tweaks. To spot those necessary changes, you have to fully understand what's going on, which can be exhausting and tedious. Reviewing hundreds of lines of code across multiple files is incredibly tiring and grueling and I'm starting to think it is taking me more time than writing the thing myself!\n\nI’m still figuring this out, but my next step is to try implementing these complex tasks myself. I'll still have AI write the utility functions and tests, and use it to review my code for missing edge cases or ACs, but I’ll put in the overall structure myself. I think this approach might save some time (or maybe not) but it will definitely be far more engaging and rewarding",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Personal reflection/realization about the poster's own AI-assisted workflow on brownfield code, no concrete ask, no general defended thesis -- nuanced, anchored in their own experience."
   },
   {
     "id": 94,
     "text": "What was the biggest skill gap between college and your first SWE job?. One thing that's surprised me is how little discussion there is around the transition from student to engineer.\n\nMost advice focuses on getting the offer.\n\nMuch less focuses on what happens after.\n\nFor those already working:\n\nWhat was the biggest thing you had to learn that college, internships, and interview prep didn't prepare you for?\n\nNot technical skills necessarily—could be communication, debugging, dealing with ambiguity, understanding large codebases, etc",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Bare discussion-prompt poll with no stated personal stakes for the poster, no story, no thesis -- rule-4 default."
   },
   {
@@ -710,7 +710,7 @@
     "id": 102,
     "text": "Is this career path more about luck than anything else now if we want to do well financially?. Feeling like I can work very very hard & still would need a lot of luck in this field, to get a high paying SWE role & also to not get laid off. I get the sense it wasn’t like this until the last few years, but I admit I feel frustrated as a new grad because I feel like I could work my ass off but just not have the right opportunity. So I feel like my destiny is less and less in my hands, which frustrates me",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Claims a structural shift ('wasn't like this until the last few years', success now depends more on luck than merit) -- a defended position about the field, despite frustrated tone."
   },
   {
@@ -724,14 +724,14 @@
     "id": 104,
     "text": "Any of you have a dev that is less skilled than you, call you a junior?. At the last place I worked, there was this \"experienced\" dev mentoring. Well because he built the whole system (solo homegrown dev). No technical management, so nobody knew about the code quality or even what that meant. So he took advantage. This dev built one of the worse codebases known to man.\n\n* No documentation (I had to reverse engineer everything)\n* Built an API and told me the responses are random. (had to teach myself a whole different language and reverse engineer it and built TS definitions to consume it)\n* No type safety\n* Used libs when the language supported that natively...\n* 0 tests\n* Then wrote tests that were 100% flaky\n* Used the entire company to learn\n* Massive lack of process.\n\nAnyways...it takes me a while to fix some bugs and changes (Note this was when AI hype and ChatGPT was all the craze and new, not Claude Code quality at all). A big part of the codebase was definitely AI generated. So at this time its very bad.\n\nAnd there were times he got mad at me why it took so long for me to fix a bug or when me and others made mistakes. Kept calling me a junior. Like bro...majority of the time when stuff gets messed up in software its because there is no process or system. If I didn't make the mistake, the next dev would have... Had to spend a while to get testing to prevent regressions ugh",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Dominated by a specific recounted codebase/mentor incident; closing line is a solidarity-flavored rhetorical question, not a real ask or general thesis."
   },
   {
     "id": 105,
     "text": "People that weren’t good programmers after uni, how did it turn out?. It is something I have been trying to avoid admitting to myself. Deep down I wish I could find a job that doesn't require me to write a SINGLE code. Another part of me doesn't wanna give up. Where I live CS and engineering fields are usually longer and include master in them so I am doing my masters in CS and still not sure. I mean it is too late for me to drop out or change. I have been deluding myself for far too long thinking all the struggle and sleepless nights I put into it was normal and I shouldn't give up. I did a few personal projects last summer, even tho I liked it more thsn school I kinda was still not that excited or into it. All in all I have come to the conclusion and hard pill that I don't like and may never like programming. I can code and have solved many leetcodes last summer but I am not a good programmer. I genuinely feel like I fked myself up so much. In todays economy and world even people with solid programming skills and lots of experience struggle to find a job. What will become of me? Work retail after all those sleepless nights? Has anyone ever felt the same way? How did it go?",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Re-classified under tightened rule 1: poster has already decided to stick with their path; 'has anyone felt the same' is solidarity-seeking, not a genuine open decision question."
   },
   {
@@ -745,7 +745,7 @@
     "id": 107,
     "text": "What was the project that got you hired, that kicked off your career?. What was the project that got your first foot in the door?",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Bare discussion-prompt question with no stated personal stakes for the poster, no story, no thesis -- rule-4 default."
   },
   {
@@ -787,7 +787,7 @@
     "id": 113,
     "text": "How do you feel about the current state of the computer science market compared to the effort that you put in to get where you are?. Before I even start this, I promise to not make this self deprecating as possible. \n\nComputer science is a hard major and there was a lot of promise when I started in college and I remember people saying how good of a major it was and if you worked hard through it, it’d be worth it. Even after graduating, you still put in work preparing for interviews, leetcode, etc. I honestly really liked programming and learning the logic behind it while also being to able to have a job and provide for myself and others so all that work was worth it. I remember my first actual software engineering job and it felt great. \n\nHowever, with how the market is now and how it’s growing, it doesn’t seem as worth it now. There’s so much uncertainty about the field and the amount of learning is just increasing. It feels as if you have to work twice as hard and have twice the luck to just get an interview. Then, the interview process takes forever and you could get halfway through before the company changes their agenda, the job position gets dropped or you just have a bad day and mess up on one part of the five step interviews. \n\nI’m not trying to say that you won’t make it and this field isn’t worth. It absolutely is and computer science in itself is really cool to learn. I’m not trying to discourage anyone from pursing this career, I’m more so reflecting how it changed from a great opportunity where the hard work pays off to somewhat of whatever it is now",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Defends a nuanced position (the field is still worth it but the effort-to-reward ratio has shifted), argued with reasoning rather than asking a personal decision question."
   },
   {
@@ -822,7 +822,7 @@
     "id": 118,
     "text": "Engineering Manager facing Redundancy. Hi all,\n\nI’m based in the UK but work for a US firm and have notified that I’m facing redundancy. I’ve been in the industry for around 13 years (DevOps Engineer) with the last 5 as a manager.\n\nI’ve managed to stay up to date with the tech and can still get my hands dirty, albeit a little rusty compared to my IC’s. \n\nI thought this was going to be a career for life but the market in the UK seems grim - other friends who have already lost their jobs have been unemployed for a significant period of time as company seek to leverage AI and offshore.\n\nI’m totally numb and I don’t know what to do anymore - part of me wants to leave the industry, but I don’t now what I’d do instead that would leverage these skills and attract a similar salary. Folks have said become a plumber or electrician because AI isn’t coming for these “hands on” skills",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Weighs an internal dilemma but never poses an explicit question to readers -- emotional processing without a real ask. Boundary vs advice_seeking."
   },
   {
@@ -889,13 +889,6 @@
     "notes": "Explicit ask for phrasing/strategy on a pending internal-transfer conversation."
   },
   {
-    "id": 128,
-    "text": "DEAR PROFESSIONAL COMPUTER TOUCHERS -- FRIDAY RANT THREAD FOR June 19, 2026. AND NOW FOR SOMETHING ENTIRELY DIFFERENT.\n        \nTHE BUILDS I LOVE, THE SCRIPTS I DROP, TO BE PART OF, THE APP, CAN'T STOP\n        \nTHIS IS THE RANT THREAD. IT IS FOR RANTS.\n\nCAPS LOCK ON, DOWNVOTES OFF, FEEL FREE TO BREAK RULE 2 IF SOMEONE LIKES SOMETHING THAT YOU DON'T BUT IF YOU POST SOME RACIST/HOMOPHOBIC/SEXIST BULLSHIT IT'LL BE GONE FASTER THAN A NEW MESSAGING APP AT GOOGLE.\n\n(RANTING BEGINS AT MIDNIGHT EVERY FRIDAY, BEST COAST TIME. PREVIOUS FRIDAY RANT THREADS CAN BE FOUND [HERE](https://www.reddit.com/r/cscareerquestions/search?q=Friday+Rant+Thread&restrict_sr=on&sort=new&t=all).)",
-    "label": "venting",
-    "needs_review": true,
-    "notes": "Recurring 'Friday Rant Thread' meta-post template with no actual authored content -- not a genuine take. Flagging for review: consider excluding from the dataset since it isn't an individual post expressing a rhetorical mode."
-  },
-  {
     "id": 129,
     "text": "(3 YoE, Backend) Stopped learning at my job, struggling to hop. As the title says, I've basically stopped learning and growing at my job I've been at for 2 years. When I first started, I was given some big and complicated tasks. But lately all the complicated work (devops, big new features, etc) is handled by my manager and our one full stack engineer. I'm the sole backend engineer on the team, so it's frustrating that I'm not being given opportunities to grow. \n\nSome days I'll have literally nothing to do. I can't even address code debt on the backend because it'll just never get reviewed and merged. In my last yearly review with my manager I asked for more opportunities to grow (like taking on devops tasks), he agreed, but it never happened. His planning is horrible and then when it's time to implement, we basically skip designing entirely and he throws all the work at his LLMs and everything lives in his head. \n\nObviously this structure (or lack thereof) is unconventional. But given that I've had little opportunities to grow lately, I'm finding it hard to figure out how to job hop. What do I even talk about in interviews if I haven't done a whole lot of big value tasks? Do I lie and say I implemented things that my manager actually did? Do I work on a complicated side project even if interviewers don't care about side projects? I could hypothetically build something that is relevant to our business domain and just say that I built it on the job (with frontend, devops, backend, etc).\n\nI'm sure I'm not the only one who has been in this situation. Even with the job market being as it is, I don't want to resign myself to another 1-2 years of career growth stagnation waiting for things to get better here",
     "label": "advice_seeking",
@@ -927,21 +920,21 @@
     "id": 133,
     "text": "How do big companies keep thriving despite massive layoffs?. Hey everyone, been seeing layoff news nonstop and it's honestly stressing me out. What gets me is these companies cut thousands of people and somehow still functional fine and come out \\*more\\* profitable. How?\n\nAre they actually replacing that many roles with AI now, or is that just the excuse? And is the remaining staff just silently drowning in extra work?\n\nTrying to stay positive but the job market feels really bleak rn. Would love some honest takes from people who've been through it",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Genuine curiosity about an external phenomenon (how big companies stay profitable through layoffs) but no personal decision and no thesis of the poster's own -- rule-4 default."
   },
   {
     "id": 134,
     "text": "Has anybody ever been cold-called about a new posting that matches your experience?. A lot of firms will put in their rejection emails something to the effect of \"we'll keep your resume on file and if anything comes up that more closely aligns with your experience, we'll let you know.\"\n\nHas this ever actually happened to anybody? I'd like to hear your experience",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Bare curiosity question about a general hiring practice, no personal decision pending, no story, no thesis."
   },
   {
     "id": 135,
     "text": "What is the job market like for clearances?. Are there plenty of well paying big tech jobs, or do they fall more into traditional engineering salaries? How's the competitiveness?",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Terse bare market-info question with no personal context disclosed -- no decision, no story, no thesis."
   },
   {
@@ -1011,14 +1004,14 @@
     "id": 145,
     "text": "What do you think is the most underrated Tech position currently?. Imo, HIT is usually the least talked about one from my experience",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Bare curiosity poll, no personal decision, no story, no thesis -- rule-4 default."
   },
   {
     "id": 146,
     "text": "29M, living off SSDI for 3 years straight, wanting to finish my CS degree or find work. Advice?. I'm 29M, and have been unemployed for about 3 years straight now. I've just been living off of SSDI in my own apartment, and my mother and I are currently in an argument about me finding work.\nI have about 2 years of a computer science degree completed from about 10 years ago, though I had to drop out numerous times due to mental health reasons (I'm diagnosed bipolar I, anxiety, depression). I can't see a board easily anymore due to glaucoma causing loss of vision in my right eye, and can't really drive anyway - I somehow have a clean legal record, but have caused a number of accidents/crashes, and eventually decided to hang up the towel in 2020, but keep my license, just in case.\nIn 2024, I decided I wanted to go back to college online and finish my bachelor's. But the university I attended was for-profit and predatory, to say the least. I did well academically, but after only 8 months of online college I racked up $15k in debt via loans.\nA friend in the computer industry for 20+ years convinced me my degree wouldn't be worth it, and to drop out again. I did, and we (mostly he and his girlfriend, if I'm being honest) spent the next year filing paperwork for Total and Permanent Disability loan discharge, which was approved in November last year.\nAs a result, I can't take out federal student loans for the next 2.5 years without reinstating my old loans. I found another online university recently, Western Governors University, that's non-profit and competency-based, which means they charge a flat rate per 6-month term, and I basically dictate the pace I go at.\nI filled out another FAFSA, received max Pell Grants ($7.4k), and am still about $600 short per term. I tried asking my mother if she could spare $100 a month for 2 years so I could finish my degree, but she just got mad and told me to find a \"real\" job, contradicting her previous words from childhood that I should attend college because I'm \"smart\".\nI did well in high school, but that means nothing.\nIn terms of computer knowledge, it's pretty limited by most standards. I know some basic Python and Bash syntax, run Debian 12 on a ThinkPad T480 with 256 GB storage, 24 GB RAM (16 of which I installed myself), plus I know a little bit of Git from my friend helping me build a basic website with Netlify to try and sell my little board game ideas I had.\nThe game was apparently alright, but the prototyping publisher went under after we only had 10 shoddy copies made, so I let the domain expire. But, in addition to Python/Bash/Git, I have books on C, Linux/Unix, math for programming, even programming for the original Game Boy in its assembly.\nI want to learn how to develop my board game idea into an indie game, then sell the ROM on [itch.io](http://itch.io), plus perhaps manufacture cartridges one day, but that's still a ways away, obviously, and more like starting a business again anyway than finding a job.\nI always wanted to use a CS degree to get into game/software development, but after self-studying a bit in the past year or so, I figured I could also go into system administration or embedded systems.\nBut, again, I can't afford college without help. I called my old caseworker at Blind and Visual Services, who told me to find more info about WGU before he'd consider helping. I'm going to apply for scholarships, but those aren't guaranteed.\nMeanwhile, I'm just now finding out about running small AI models locally using Ollama. Got simple chat and Python code generation working, but I obviously still want to know the material I want to know, by myself.\nWith the job market in the toilet, though, am I just sounding crazy, wanting to finish my degree?\nLuckily I have a partner now who loves me for who I am, but I have no way of supporting them or being able to move in with them, after losing a job opportunity for a local casino that would have paid $25/hr. I can tell finances and not moving in with them are putting a strain on our relationship, and I don't want to lose them.\nI talk about The American Dream with my therapist and how it's increasingly out of reach for my generation. But yeah...any advice you guys can give would be greatly appreciated. Thanks",
     "label": "advice_seeking",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Long personal history culminating in an explicit, genuine ask for advice. Note: discloses mental health/disability history -- flagging for sensitivity review alongside the rhetorical-mode label."
   },
   {
@@ -1078,13 +1071,6 @@
     "notes": "Explicit ask ('how should I start again, what can I do') about the poster's own motivation after a rescinded offer."
   },
   {
-    "id": 155,
-    "text": "[OFFICIAL] Exemplary Resume Sharing Thread :: June, 2026. Do you have a good resume? Do you have a resume that caught recruiters' eyes and got you interviews? Do you believe you are employed as a result of your resume? Do you think others can learn from your resume? Please share it here so that we can all admire your wizardry! Anyone is welcome to post their resume if you think it will be helpful to others. Bonus points if you include a little information about yourself and what sort of revision process you went through to get it looking great. \n\n**Please remember to anonymize your resume if that's important to you.**\n\nThis thread is posted **every three months**. Previous threads can be found [here](https://www.reddit.com/r/cscareerquestions/search?q=Exemplary+Resume+Sharing+Thread&restrict_sr=on&sort=new&t=all)",
-    "label": "venting",
-    "needs_review": true,
-    "notes": "Recurring '[OFFICIAL] Exemplary Resume Sharing Thread' meta-post template, no individual authored content. Flagging for review: consider excluding, same as ID 128."
-  },
-  {
     "id": 156,
     "text": "Recruiter went silent after salary talk - overthinking it or red flag?. Looking for some outside perspective because I've been in my own head about this all weekend.\n\nI've been interviewing for a senior individual-contributor role at a large tech company since three months. Long process, multiple rounds. I finished the final interview with the hiring manager and it went really well — the recruiter actually opened our next call by saying the team's feedback was \"exceptional,\" and the HM gave a verbal thumbs-up.\n\n&#x200B;\n\nA few days later I had the call with the recruiter to talk expectations. We discussed compensation and level. On level, she was a bit vague and wouldn't fully commit to where the role sits, which I pushed back on. On comp, I gave a researched range; she gave the usual \"money isn't everything, think about the growth/upside\" pitch but didn't say my number was off. She ended by saying she'd come back to me within 24 hours.\n\n&#x200B;\n\nThat was over a week ago. Nothing. She was quick to respond throughout the whole process before this, so the sudden silence stands out. I sent one polite follow-up a few days ago referencing my notice period and asking about timeline — still no reply.\n\n&#x200B;\n\nWhat's nagging me:\n\nIf my number was way too high, wouldn't she have flagged it on the call instead of going quiet?\n\nCould they be circling back to another candidate who also passed?\n\nOr is this just normal internal approval lag (leveling sign-off, comp approval) and I'm reading rejection into ordinary slowness?\n\n&#x200B;\n\nFor what it's worth, my fallback isn't terrible, I have my current job and the worst case is just a delayed start, so I'm not desperate. But the not-knowing is killing me.\n\n&#x200B;\n\nFor those who've been on the hiring side or been through this: does a recruiter going dark right after the comp conversation usually mean bad news, or is this just how the sausage gets made? And how long would you wait before nudging again / going to the HM?",
     "label": "advice_seeking",
@@ -1137,14 +1123,14 @@
     "id": 163,
     "text": "So social mobility just dies down?. There aren't that many fields with so many opportunities for so many people?How do poor people even become rich or are we just going to be poor our whole lives?",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Rhetorical societal lament ('how do poor people even become rich'), no personal decision, no story, no defended thesis -- rule-4 default."
   },
   {
     "id": 164,
     "text": "Call back after cool off?. I recently interviewed for a position I was very excited for. I passed the screening interview, and got 3/4 yesses in the final, but the “no” ended up hindering my offer :( \n\nMy recruiter reached out explaining the circumstances and that there is a 6 month cool off period, but that I could apply again and reach out to her after if I found another position of interest.\n\nI know I shouldn’t get my hopes up, but I’m hoping that having the recruiter contact could help in the future? Was just wondering if anyone had similar experiences. I won’t count on anything but am just wanting to gauge. \n\nTysm",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Re-classified under tightened rule 1: bare curiosity question with minimal personal context, closer to the bare-curiosity pattern (cf. IDs 86/134) than a primary decision ask."
   },
   {
@@ -1158,7 +1144,7 @@
     "id": 166,
     "text": "What do you do to practice and perfect a language?. Where do you actually practice to master a language? Is it just on platforms like LeetCode, Codeforces, and HackerRank, or is there somewhere else",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Bare practice-method question with no personal context disclosed, no decision, no story, no thesis -- rule-4 default."
   },
   {
@@ -1172,7 +1158,7 @@
     "id": 168,
     "text": "Any new advice for entry level IT roles?. I'm posting this in a couple subs to see if anyone has advice I haven't heard before.\n\nI graduated University last May with a bachelors in Statistics and Computer Science (with honors, multiple projects, and a high gpa with internship experience at a startup). I have probably applied to 2500+ jobs and been through 60+ interviews the past year, and I have got nothing. No job offer.\n\nRecently, the closest I got is an onsite final interview after a 2 month process that I thought went well for one role. Rejected because I did not have enough experience. That whole process took 6 fucking hours and a flight halfway across the country, all to get rejected.\n\nI've been crying myself to sleep this past week. I wasted a year of my 20s trying to get a job because I couldn't get an internship in junior year (and believe me I really tried). Most of my friends who got jobs lucked into internships in their junior year. They weren't really any more qualified than me for some of those roles. A couple of my friends somehow secured jobs after without internships, even though again, they are at my qualifications or below them when they got hired.\n\nI've literally tried everything. Referrals, applying to jobs with low applications already, tailoring resumes to fit jobs. I've increased my applications this past month because I am desperate. I just want a job so I can move out and do something that isn't fucking applying to workday, only to get ghosted or get rejected 3 months later. Even when I pass the coding interviews, I still get rejected. I am super close to giving up. Luckily I am an atheist because I would hate to worship a god who seems to hate me so much.\n\nI know it isn't just me and other people have it tough. Idk what else to do. I am not getting jobs because I don't have experience, but I can't get experience without a job or internship. And most internships only take students currently pursuing a bachelors. Most entry level jobs I see are just filled with either referrals from people really high up in the company or interns.\n\nI have a coding test and 2 interviews with 3 different big companies, but I know I am probably just getting rejected anyways, so what even is the point.\n\nI also applied and got into a masters at a local university, but even masters grads are struggling to get jobs. I am close to just giving up and realizing IT isn't for me. I already began the transition to studying for the LSAT, but that would still be another year wasted since I would only start in Fall, 2027.\n\nI haven't received the offer, but the other option is to do the Dev10 program, but that requires a 27 month commitment for 60% of the rate of someone who got hired the regular way. So I am probably still screwed there.\n\nIf anyone has advice beyond you keep on applying, it would be appreciated",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Re-classified under tightened rule 1: extensive emotional venting about a brutal job search; the closing 'if anyone has advice... appreciated' is a generic tag-on, not the primary point."
   },
   {
@@ -1186,7 +1172,7 @@
     "id": 170,
     "text": "2nd and 3rd one of these I've gotten.... I received this email yesterday from \"Walter Bolton\": \n\nGreetings,\n\nThank you for your interest in the Remote Software Engineer role at HungerRush and for the time and effort you put into your application.\n\nAfter carefully reviewing your profile along with the positive feedback received via LinkedIn, our hiring team was very impressed with your background. Your technical skills, professional achievements, and overall experience closely match what we are looking for, and we would like to invite you to proceed to the next stage of our hiring process.\n\nIf you are interested in continuing, please reply to this email with “YES” to confirm your participation.\n\nWe appreciate your consideration of a career with HungerRush and look forward to hearing from you.\n\nBest regards,\n\nWalter Bolton\n\nHiring Team\n\n￼\n\nAnd this one last week from \"Conor Bolton\":\n\nHello,\n\nWe appreciate your interest in the Remote Software Engineer opportunity with NinjaOne and thank you for taking the time to submit your application.\n\nAfter carefully evaluating your background and reviewing the feedback received through LinkedIn, our recruitment team was impressed by the depth of your technical expertise, professional achievements, and overall career experience. Your qualifications closely match the skills and attributes we value, making you a standout candidate for this role.\n\nAs a result, we are pleased to invite you to advance to the next phase of our selection process.\n\nShould you wish to proceed, simply reply to this email with \"YES\" to confirm your continued interest.\n\nThank you for considering NinjaOne as the next step in your professional journey. We look forward to hearing from you and exploring the possibility of working together.\n\nWarm regards,\n\nConor Bolton\n\nHiring Team\n\n\\--\n\nConor Bolton\n\nHiring Team\n\nI've seen this scam before. You reply yes, then they send you a word doc \"screening\", then you're \"hired\" and they need your bank account to deposit an electronic check for \"reimbursement\" for equipment that you haven't bought yet (pretty sure that's not how reimbursement works lol). \n\nAnything I can do to report these scamming pieces of shit?",
     "label": "commentary",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Re-classified under tightened rule 1: dominant content is the specific scam-email incident; 'anything I can do to report' is a brief tag-on."
   },
   {
@@ -1242,7 +1228,7 @@
     "id": 178,
     "text": "0yoe ,how are yall doing nowadays?. Do you just sit at home all day?got a non technical job?Given up on pretty much everything?",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Bare solidarity-seeking question with no personal decision, no story, no thesis -- rule-4 default."
   },
   {
@@ -1256,7 +1242,7 @@
     "id": 180,
     "text": "a lost intern. Just started internship last week and I'm lost. Their core system is in Java Spring Boot. It's filled with abstract classes and interfaces and just so many files of it. To top it all off, it's all built around this core abstraction that I don't even understand, but it's basically some sort of engine which distributes and orchestrates the generation of the final output.  \n  \nI've briefly used Spring Boot and I understand the basics of the controller/service/repository pattern, but that is all. \n\nMy project is something that I can probably code up if I didn't have to care about design, abstractions, scalability, and integration into the system, but I do. \n\nI spent this week on the HLD for part of the project, dealing with the cloud infra, database schemas, and some business specific logic and flow chart. Now for the actual coding, I'm just lost. I have no idea how to actually work inside the codebase, nor how to start. I'm getting bogged down in thinking what is the best way to do something. Like should I have an interface or an abstract class and then make the service class implement/extend the base or not, etc...\n\nThe entire codebase is filled with abstractions, which I'm sure there is good reason for, but I currently don't understand it, and I don't know how to write them either. I don't know if I'm overthinking it or what, but like for example one service I need to write is a parser for some input file. Now the second part of my project takes in a similarly structured input file, but it's slightly different in terms of what it outputs and the file format. So like do I make an interface, an abstract class, or just 2 entirely separate services. this might be a bad example, but like I'm trying to write in such a way that I can reuse stuff, but I just suck at it.  \n\nI'm also the first intern my team has had, so I don't know if maybe my project is too big, or I'm just stupid or what. Even my manager said the project might not be finished, and at first I thought he was just joking, but its lowkey looking like a reality lmao.    \n  \nI left a prev internship where it was 'swe' but the work was so much simpler, I left because I was bored and wanted a challenge, and I guess I got quite the challenge ahead of me.\n\nNot sure what I'm looking for here tbh, mostly a rant, maybe some advice would be helpful. I'm really struggling with design. Do I spend some time diving into java or design or what. \n\nI have access to a lot of AI tools, but it's not even helpful since I don't know wtf I'm doing so it starts to generate a lot of BS",
     "label": "venting",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Re-classified under tightened rule 1: self-described as 'mostly a rant'; the closing question is hedged/secondary to the venting."
   },
   {
@@ -1316,13 +1302,6 @@
     "notes": "Explicit ask ('how should I value stock options') about a real offer decision."
   },
   {
-    "id": 189,
-    "text": "Interview Discussion - June 08, 2026. Please use this thread to have discussions about interviews, interviewing, and interview prep. Posts focusing solely on interviews created outside of this thread will probably be removed.\n        \nAbide by the rules, don't be a jerk.\n        \nThis thread is posted each **Monday and Thursday at midnight PST**. Previous Interview Discussion threads can be found [here](https://www.reddit.com/r/cscareerquestions/search?q=Interview+Discussion&restrict_sr=on&sort=new&t=all)",
-    "label": "venting",
-    "needs_review": true,
-    "notes": "Recurring '[Interview Discussion]' meta-post template, no individual authored content. Flagging for review: consider excluding, same as IDs 128/155."
-  },
-  {
     "id": 190,
     "text": "How do I specialize?. Hi,\n\nI am a senior Devops/Platform Engineer with 6 years of experience. I work mostly with Azure + some AWS and on-prem. My jobs were always \"Jack of all trades\" kinda deal. Set up networking, dns, kubernetes, certs, firewalls, pipelines, observability, argo for devs and maybe some managed database. I also sometimes program or debug applications for developers(c# and javascript).   \n  \nI don't hate it, but it just feels so... basic, I am not gaining any deep knowledge or becoming an expert on some subject. This is quite demotivating for me - I feel stagnant in my career.  Despite my pay growing more than 2x in the last 4 years, I feel like I could do all of this stuff back then without any issues. This is another demotivating factor, I feel like, because of my broad scope, my salary is based on yoe, instead of actual knowledge.\n\nI thought about changing jobs, but when I look at job boards(Europe) all I see are jobs with nearly exactly the same responsibilities as what I'm doing right now.   \n  \nPlease share if you have some thoughts/advice on the matter",
     "label": "advice_seeking",
@@ -1354,7 +1333,7 @@
     "id": 194,
     "text": "Need advice for future career prospects. Preferably from senior engineers. Stuck in a dilemma. Hello everyone. I'm a fresh graduate.  I finished my final semester  as a CS major in may.  I have started working in a startup . I want to know if my current work will be useful for my future and long term goals. ...\n\n&#x200B;\n\nFirstly Background: Mainly backend. Finished an internship at an infra company. I did do some solid work. Ci cd pipelines. Writing test cases. Building features and deploying them... Etc.  My academic background is ML. Specifically CV. I have one research internship where i worked on detection and tracking and a bunch of classic CV problems. Strictly speaking my ML/CV skills are purely academic / research oriented as I have hardly worked outside of notebooks. \n\n&#x200B;\n\n&#x200B;\n\nCurrent work: swe at a robotics startup. Working on a bunch of optimisation problems. And writing algorithms . Path planning , control, perspectives  and so on.  Optimising some of the algorithms... Etc. It's the type of work where leetcode skills are used more if you get me. Also as it is a robotics company. Occasionally i am required to interact with hardware. \n\n&#x200B;\n\n&#x200B;\n\nFuture goals.  Swe at big tech. First priority. Or ML role at big tech. Second priority.... I'm cool with both . \n\n&#x200B;\n\nThing is I am very burned out from my work already.   If you tell me if you have to develop skills on the side I most probably can't do it. So this work has to count for something",
     "label": "advice_seeking",
-    "needs_review": true,
+    "needs_review": false,
     "notes": "Title makes an explicit ask ('need advice... stuck in a dilemma') even though the body itself doesn't end in a direct question."
   },
   {

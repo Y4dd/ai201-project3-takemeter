@@ -48,7 +48,7 @@ else defended position or recounted story/data/event → `commentary`; else → 
 
 ## Hard constraints
 
-- **200 examples**, balance: no label > 70%, target ≥ 20% each.
+- **197 examples** (3 meta-thread template posts dropped post-M3, see planning.md), balance: no label > 70%, target ≥ 20% each.
 - **Mutual exclusivity** via the precedence rule — exactly one label per post.
 - The JSON (`dataset_labeled.json`) is the working source of truth; `dataset.csv` is a
   regenerated export with schema exactly `text,label,notes` for the notebook.
